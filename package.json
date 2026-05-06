@@ -1,0 +1,51 @@
+{
+  "name": "@promnet/gemini-html-generator",
+  "version": "0.1.0",
+  "description": "Single-shot HTML landing-page generator using Google Gemini — BYOK, dependency-free, Cloudflare Worker compatible",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "keywords": [
+    "gemini",
+    "google-gemini",
+    "html-generator",
+    "landing-page",
+    "ai",
+    "byok",
+    "cloudflare-workers",
+    "edge",
+    "single-shot",
+    "no-dependencies"
+  ],
+  "homepage": "https://github.com/csiber/gemini-html-generator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/csiber/gemini-html-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/csiber/gemini-html-generator/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Polyák Csaba (PromNET)",
+    "email": "info@promnet.hu",
+    "url": "https://promnet.hu"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
